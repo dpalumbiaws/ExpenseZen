@@ -1,6 +1,7 @@
 {
   "name": "expensezen",
   "version": "1.0.0",
+  "author": "Dennis Palumbi",
   "scripts": {
     "start": "expo start --dev-client",
     "android": "expo run:android",
