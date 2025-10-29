@@ -32,3 +32,4 @@ visualize their expenses through intuitive pie charts, set monthly budgets, and 
 <img src = "https://github.com/Vladimir-Ciuculescu/ExpenseZen/assets/97725392/925b9310-507c-401a-b02f-fe19aa30f754" width = "100%"/>
 
 # ExpenseZen
+# ExpenseZen
